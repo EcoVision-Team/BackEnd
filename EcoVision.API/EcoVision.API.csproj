@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+<Project Sdk="Microsoft.NET.Sdk.Web"><PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup><ItemGroup><PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15"/><PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2"/></ItemGroup><ItemGroup><ProjectReference Include="..\EcoVision.BLL\EcoVision.BLL.csproj"/></ItemGroup></Project>
+=======
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
@@ -23,3 +26,4 @@
   </ItemGroup>
 
 </Project>
+>>>>>>> a26edc58ac0b81f40a691215691281b35ca4f1ee
