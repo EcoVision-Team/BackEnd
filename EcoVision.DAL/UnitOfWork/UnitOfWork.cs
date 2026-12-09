@@ -7,7 +7,11 @@ namespace EcoVision.DAL.UnitOfWorks;
 public class UnitOfWork : IUnitOfWork
 {
     private readonly EcoVisionDbContext _context;
-    public UnitOfWork(EcoVisionDbContext context) => _context = context;
+
+    public UnitOfWork(EcoVisionDbContext context)
+    {
+        _context = context;
+    }
 
     public Task<int> SaveChangesAsync(CancellationToken ct = default)
         => _context.SaveChangesAsync(ct);
