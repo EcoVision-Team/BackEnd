@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("b7f3e8c2-9a1d-4e5b-8c3f-1a2b3c4d5e6f")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("EcoVision.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a26edc58ac0b81f40a691215691281b35ca4f1ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("EcoVision.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EcoVision.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

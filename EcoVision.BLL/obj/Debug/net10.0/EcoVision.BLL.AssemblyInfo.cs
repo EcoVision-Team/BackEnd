@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EcoVision.BLL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a26edc58ac0b81f40a691215691281b35ca4f1ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("EcoVision.BLL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EcoVision.BLL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

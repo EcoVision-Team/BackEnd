@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\computer engineering\\progict test\\EcoVision.BLL\\EcoVision.BLL.csproj": {}
+    "E:\\computer engineering\\Ecovision\\EcoVision.BLL\\EcoVision.BLL.csproj": {}
   },
   "projects": {
-    "E:\\computer engineering\\progict test\\EcoVision.BLL\\EcoVision.BLL.csproj": {
+    "E:\\computer engineering\\Ecovision\\EcoVision.BLL\\EcoVision.BLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\computer engineering\\progict test\\EcoVision.BLL\\EcoVision.BLL.csproj",
+        "projectUniqueName": "E:\\computer engineering\\Ecovision\\EcoVision.BLL\\EcoVision.BLL.csproj",
         "projectName": "EcoVision.BLL",
-        "projectPath": "E:\\computer engineering\\progict test\\EcoVision.BLL\\EcoVision.BLL.csproj",
+        "projectPath": "E:\\computer engineering\\Ecovision\\EcoVision.BLL\\EcoVision.BLL.csproj",
         "packagesPath": "C:\\Users\\LOQ\\.nuget\\packages\\",
-        "outputPath": "E:\\computer engineering\\progict test\\EcoVision.BLL\\obj\\",
+        "outputPath": "E:\\computer engineering\\Ecovision\\EcoVision.BLL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,11 +33,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "E:\\computer engineering\\progict test\\EcoVision.DAL\\EcoVision.DAL.csproj": {
-                "projectPath": "E:\\computer engineering\\progict test\\EcoVision.DAL\\EcoVision.DAL.csproj"
+              "E:\\computer engineering\\Ecovision\\EcoVision.DAL\\EcoVision.DAL.csproj": {
+                "projectPath": "E:\\computer engineering\\Ecovision\\EcoVision.DAL\\EcoVision.DAL.csproj"
               },
-              "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj": {
-                "projectPath": "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj"
+              "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj": {
+                "projectPath": "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj"
               }
             }
           }
@@ -67,17 +67,25 @@
               "target": "Package",
               "version": "[12.2.0, )"
             },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[10.0.16, )"
+            },
             "Microsoft.Extensions.Logging.Abstractions": {
               "target": "Package",
-              "version": "[10.0.15, )"
+              "version": "[11.0.1, )"
             },
             "Microsoft.Extensions.Options": {
               "target": "Package",
-              "version": "[10.0.15, )"
+              "version": "[11.0.1, )"
             },
             "System.IdentityModel.Tokens.Jwt": {
               "target": "Package",
-              "version": "[8.23.0, )"
+              "version": "[8.25.0, )"
             }
           },
           "imports": [
@@ -374,14 +382,14 @@
         }
       }
     },
-    "E:\\computer engineering\\progict test\\EcoVision.DAL\\EcoVision.DAL.csproj": {
+    "E:\\computer engineering\\Ecovision\\EcoVision.DAL\\EcoVision.DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\computer engineering\\progict test\\EcoVision.DAL\\EcoVision.DAL.csproj",
+        "projectUniqueName": "E:\\computer engineering\\Ecovision\\EcoVision.DAL\\EcoVision.DAL.csproj",
         "projectName": "EcoVision.DAL",
-        "projectPath": "E:\\computer engineering\\progict test\\EcoVision.DAL\\EcoVision.DAL.csproj",
+        "projectPath": "E:\\computer engineering\\Ecovision\\EcoVision.DAL\\EcoVision.DAL.csproj",
         "packagesPath": "C:\\Users\\LOQ\\.nuget\\packages\\",
-        "outputPath": "E:\\computer engineering\\progict test\\EcoVision.DAL\\obj\\",
+        "outputPath": "E:\\computer engineering\\Ecovision\\EcoVision.DAL\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -403,8 +411,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj": {
-                "projectPath": "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj"
+              "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj": {
+                "projectPath": "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj"
               }
             }
           }
@@ -428,7 +436,7 @@
           "dependencies": {
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
-              "version": "[10.0.15, )"
+              "version": "[10.0.0, )"
             }
           },
           "imports": [
@@ -725,14 +733,14 @@
         }
       }
     },
-    "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj": {
+    "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj",
+        "projectUniqueName": "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj",
         "projectName": "EcoVision.Models",
-        "projectPath": "E:\\computer engineering\\progict test\\EcoVision.Models\\EcoVision.Models.csproj",
+        "projectPath": "E:\\computer engineering\\Ecovision\\EcoVision.Models\\EcoVision.Models.csproj",
         "packagesPath": "C:\\Users\\LOQ\\.nuget\\packages\\",
-        "outputPath": "E:\\computer engineering\\progict test\\EcoVision.Models\\obj\\",
+        "outputPath": "E:\\computer engineering\\Ecovision\\EcoVision.Models\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
