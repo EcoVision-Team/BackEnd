@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EcoVision.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b072701d6c999f94d878ea93d813e802bf45f7e8")]
 [assembly: System.Reflection.AssemblyProductAttribute("EcoVision.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EcoVision.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
