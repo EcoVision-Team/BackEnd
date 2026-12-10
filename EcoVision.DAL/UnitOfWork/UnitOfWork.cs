@@ -1,4 +1,5 @@
 using EcoVision.DAL.Context;
+
 namespace EcoVision.DAL.UnitOfWorks;
 
 // Wraps SaveChanges so the BLL never has to know about EF Core.
@@ -15,4 +16,3 @@ public class UnitOfWork : IUnitOfWork
     public Task<int> SaveChangesAsync(CancellationToken ct = default)
         => _context.SaveChangesAsync(ct);
 }
-

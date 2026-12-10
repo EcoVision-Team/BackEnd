@@ -1,3 +1,4 @@
+using EcoVision.API.Middleware;
 using EcoVision.BLL.DTOs.Admins;
 using EcoVision.BLL.Interfaces;
 
@@ -5,6 +6,9 @@ namespace EcoVision.API.Extensions;
 
 public static class WebApplicationExtensions
 {
+    public static IApplicationBuilder UseEcoVisionApiKey(this IApplicationBuilder app)
+        => app.UseMiddleware<ApiKeyMiddleware>();
+
     // Creates the first admin from configuration (user-secrets or environment variables).
     // If the SeedAdmin values aren't set, this does nothing.
     public static async Task SeedAdminAsync(this WebApplication app)

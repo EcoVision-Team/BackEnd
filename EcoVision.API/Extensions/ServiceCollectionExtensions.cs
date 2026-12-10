@@ -117,4 +117,21 @@ public static class ServiceCollectionExtensions
 
         return s;
     }
+
+    public static IServiceCollection AddEcoVisionCors(this IServiceCollection s, IConfiguration c)
+    {
+        var origins = c.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
+
+        s.AddCors(o => o.AddPolicy("WebPortal", policy =>
+        {
+            if (origins.Length > 0)
+            {
+                policy.WithOrigins(origins)
+                      .AllowAnyHeader()
+                      .AllowAnyMethod();
+            }
+        }));
+
+        return s;
+    }
 }
