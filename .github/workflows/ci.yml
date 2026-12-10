@@ -1,0 +1,77 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+          cache: true
+          cache-dependency-path: "**/*.csproj"
+
+      - name: Restore
+        run: dotnet restore EcoVision.sln
+
+      - name: Build
+        run: dotnet build EcoVision.sln --configuration Release --no-restore
+
+      - name: Test
+        run: >
+          dotnet test EcoVision.sln
+          --configuration Release --no-build
+          --logger "trx;LogFileName=test-results.trx"
+          --collect:"XPlat Code Coverage"
+          --results-directory ./TestResults
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: TestResults/**
+          if-no-files-found: ignore
+
+  security-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Vulnerable NuGet packages
+        run: |
+          dotnet list EcoVision.sln package --vulnerable --include-transitive 2>&1 | tee vuln.txt
+          if grep -q "has the following vulnerable packages" vuln.txt; then
+            echo "::error::Vulnerable NuGet packages found"; exit 1
+          fi
+
+      # Warning only for now. Turn into a failure (exit 1) once secrets move out of appsettings.json.
+      - name: Placeholder secrets committed
+        run: |
+          if grep -nE '"(Key|ApiKey|InternalApiKey)"\s*:\s*"replace' EcoVision.API/appsettings.json; then
+            echo "::warning::Placeholder JWT/API keys are committed in appsettings.json. Load real secrets from user-secrets or environment variables."
+          fi
