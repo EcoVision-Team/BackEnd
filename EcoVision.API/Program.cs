@@ -8,15 +8,10 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// Keep the extension methods that actually exist in your DAL/BLL/API projects:
 builder.Services.AddDataAccess(builder.Configuration);
 builder.Services.AddBusinessServices(builder.Configuration, builder.Environment);
 builder.Services.AddJwtAuthentication(builder.Configuration);
-
-// If your project uses these extensions instead/as well, verify their signatures and keep them:
-// builder.Services.AddEcoVisionServices(builder.Configuration);
-// builder.Services.AddEcoVisionAuthentication(builder.Configuration);
-// builder.Services.AddEcoVisionCors(builder.Configuration);
+builder.Services.AddEcoVisionCors(builder.Configuration);
 
 builder.Services.AddRateLimiter(o =>
 {
@@ -46,15 +41,12 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-// Enable CORS if AddEcoVisionCors / "WebPortal" policy is registered:
-// app.UseCors("WebPortal");
+app.UseCors("WebPortal");
+app.UseEcoVisionApiKey();
 
 app.UseRateLimiter();
 app.UseAuthentication();   // must run before UseAuthorization
 app.UseAuthorization();
-
-// Enable if UseEcoVisionApiKey() is registered and required for your endpoints:
-// app.UseEcoVisionApiKey();
 
 app.MapControllers();
 
