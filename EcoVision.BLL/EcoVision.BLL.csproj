@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup><ItemGroup><PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0"/><PackageReference Include="AutoMapper" Version="17.0.0"/><PackageReference Include="Microsoft.Extensions.Http" Version="10.0.15"/></ItemGroup><ItemGroup><ProjectReference Include="..\EcoVision.DAL\EcoVision.DAL.csproj"/></ItemGroup></Project>
-=======
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
@@ -25,4 +22,3 @@
   </ItemGroup>
 
 </Project>
->>>>>>> a26edc58ac0b81f40a691215691281b35ca4f1ee

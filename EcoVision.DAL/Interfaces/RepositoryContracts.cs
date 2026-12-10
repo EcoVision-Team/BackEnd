@@ -1,4 +1,0 @@
-using EcoVision.Models.Entities;
-namespace EcoVision.DAL.Interfaces;
-public interface IRepository<T> where T:class { Task<T?> GetByIdAsync(Guid id,CancellationToken ct=default); Task AddAsync(T entity,CancellationToken ct=default); void Update(T entity); void Remove(T entity); }
-public interface IUnitOfWork { IRepository<User> Users {get;} IRepository<AuthToken> AuthTokens {get;} IRepository<EmissionFactor> EmissionFactors {get;} IRepository<MediaSubmission> MediaSubmissions {get;} IRepository<DetectedActivity> DetectedActivities {get;} IRepository<CarbonCalculation> CarbonCalculations {get;} IRepository<DailyMeterReading> DailyMeterReadings {get;} IRepository<MonthlyUtilityBill> MonthlyUtilityBills {get;} IRepository<AuditLog> AuditLogs {get;} Task<int> SaveChangesAsync(CancellationToken ct=default); }
